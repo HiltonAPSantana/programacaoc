@@ -6,7 +6,7 @@ int main(){
   char nome[50];
 
   printf("Digite sua idade: \n");
-  scanf("%d", & idade);
+  scanf("%d", &idade);
 
   printf("Digite sua altura: \n");
   scanf("%f", &altura);
@@ -17,8 +17,8 @@ int main(){
   printf("Digite sua matricula: \n");
   scanf("%d", &matricula);
 
-  printf("Nome do aluno: %s - Matricula: %d", aluno, matricula);
-  printf("Idade: %d - Altura: %f", idade, altura);
+  printf("Nome do aluno: %s - Matricula: %d\n", nome, matricula);
+  printf("Idade: %d - Altura: %f\n", idade, altura);
 
   return 0;
 
